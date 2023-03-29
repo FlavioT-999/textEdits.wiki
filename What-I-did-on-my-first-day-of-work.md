@@ -1,1 +1,1 @@
-During my first day of work, I added to the repository some short texts, organising them in two different branches. 
+During my first day of work, I added some short texts to the repository, organising them in two different branches. 
